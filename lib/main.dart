@@ -32,6 +32,18 @@ class MainApp extends StatelessWidget {
                 },
                 child: Text('Button 2'),
               ),
+              SizedBox(height: 24), // Space before View Point
+              Card(
+                elevation: 4,
+                margin: EdgeInsets.symmetric(horizontal: 32),
+                child: Padding(
+                  padding: EdgeInsets.all(16),
+                  child: Text(
+                    'View Point: This is a highlighted section!',
+                    style: TextStyle(fontSize: 16),
+                  ),
+                ),
+              ),
             ],
           ),
         ),
@@ -40,3 +52,4 @@ class MainApp extends StatelessWidget {
   }
 }
 ////jkothvftggdtgfdtfdcvvgdftdchnyfythjuy
+/////// hiiiii nhellooooo
