@@ -16,8 +16,22 @@ class MainApp extends StatelessWidget {
             mainAxisAlignment: MainAxisAlignment.center,
             children: [
               Text('Hello World!'),
-              SizedBox(height: 16), // Adds spacing between texts
-              Text('Welcome to my Flutter app!'), // New text added
+              SizedBox(height: 16),
+              Text('Welcome to my Flutter app!'),
+              SizedBox(height: 24), // Space before buttons
+              ElevatedButton(
+                onPressed: () {
+                  // Add your action here
+                },
+                child: Text('Button 1'),
+              ),
+              SizedBox(height: 12), // Space between buttons
+              ElevatedButton(
+                onPressed: () {
+                  // Add your action here
+                },
+                child: Text('Button 2'),
+              ),
             ],
           ),
         ),
@@ -25,3 +39,4 @@ class MainApp extends StatelessWidget {
     );
   }
 }
+////jkothvftggdtgfdtfdcvvgdftdchnyfythjuy
